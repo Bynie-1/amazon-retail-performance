@@ -54,7 +54,7 @@ Drill-downs on category and product-level insights
 ⟡ Spot customer preference patterns through reviews and ratings.
 
 ☁︎ Links
-⟡ LinkedIn Post: [Add your LinkedIn link once posted]
+⟡ LinkedIn Post: https://www.linkedin.com/posts/aditya-kumar-rana-4aa06b293_powerbi-dataanalytics-dashboarddesign-share-7378802562705244161-99vw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcFowIB7R2E3_MxztfBOAdOd2haVB_i5nM
 
 
 ☁︎ Acknowledgements
